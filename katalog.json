@@ -419,6 +419,102 @@
       "de": "Ein betörender Duft, Leidenschaft zum Greifen nah.",
       "en": "A captivating fragrance, passion at your fingertips.",
       "preis": "24,99€  300ml"
+    },
+    {
+      "id": "sweet-hearts",
+      "kat": "romance",
+      "a": "Sweet Hearts",
+      "b": "",
+      "fr": "Une flamme, mille émotions, un amour infini.",
+      "de": "",
+      "en": "",
+      "duft": {
+        "de": "Pfingstrose & Weißer Moschus",
+        "fr": "Pivoine & Musc blanc",
+        "en": "Peony & White Musk"
+      },
+      "preis": "15€ 250ml",
+      "foto": "bilder/sweet-hearts-mwie6oeo.jpg"
+    },
+    {
+      "id": "butterfly-dream",
+      "kat": "deko",
+      "a": "Butterfly Dream",
+      "b": "",
+      "fr": "Laissez la magie s'envoler et la douceur illuminer vos instants",
+      "de": "",
+      "en": "",
+      "duft": {
+        "de": "Lavendel",
+        "fr": "",
+        "en": ""
+      },
+      "preis": "14,99€  250ml",
+      "foto": "bilder/butterfly-dream-mwievp69.jpg"
+    },
+    {
+      "id": "blue-enchantment",
+      "kat": "deko",
+      "a": "Blue Enchantment",
+      "b": "",
+      "fr": "Une touche de féerie dans votre intérieur.",
+      "de": "",
+      "en": "",
+      "duft": {
+        "de": "Aqua",
+        "fr": "",
+        "en": ""
+      },
+      "preis": "14,99€",
+      "foto": "bilder/blue-enchantment-mwieyf14.jpg"
+    },
+    {
+      "id": "jelly-dream",
+      "kat": "deko",
+      "a": "Jelly Dream",
+      "b": "",
+      "fr": "Un petit rêve marin qui fait briller votre intérieur",
+      "de": "",
+      "en": "",
+      "duft": {
+        "de": "Rose",
+        "fr": "",
+        "en": ""
+      },
+      "preis": "14,99€  250 ml",
+      "foto": "bilder/jelly-dream-mwif1a0q.jpg"
+    },
+    {
+      "id": "winter-wonderland",
+      "kat": "deko",
+      "a": "Winter Wonderland",
+      "b": "",
+      "fr": "Un petit monde enchanté, une lumière qui réchauff  l'hiver.",
+      "de": "",
+      "en": "",
+      "duft": {
+        "de": "Winter",
+        "fr": "",
+        "en": ""
+      },
+      "preis": "14,99€ 3* 150ml",
+      "foto": "bilder/winter-wonderland-mwif45qg.jpg"
+    },
+    {
+      "id": "orange-kiss",
+      "kat": "dessert",
+      "a": "Orange Kiss",
+      "b": "",
+      "fr": "Un souffle fruité, une ambiance chaleureuse.",
+      "de": "",
+      "en": "",
+      "duft": {
+        "de": "Orange Vanille",
+        "fr": "",
+        "en": ""
+      },
+      "preis": "14,99€  250 ml",
+      "foto": "bilder/orange-kiss-mwif6x67.jpg"
     }
   ],
   "geschenke": [
